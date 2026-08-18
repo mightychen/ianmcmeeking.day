@@ -135,9 +135,9 @@
   <div id="rain" aria-hidden="true"></div>
 
   <script>
-    // Target: August 20, 2026 00:00:00 ACST (UTC+9:30).
-    // The explicit +09:30 offset makes this correct regardless of the viewer's local timezone.
-    var target = new Date("2026-08-20T00:00:00+09:30").getTime();
+    // Target: Thursday, August 20, 2026 1:40 PM Eastern (EDT, UTC-4).
+    // The explicit -04:00 offset makes this correct regardless of the viewer's local timezone.
+    var target = new Date("2026-08-20T13:40:00-04:00").getTime();
 
     var IMAGES = [
       "assets/Frame 1.png",
